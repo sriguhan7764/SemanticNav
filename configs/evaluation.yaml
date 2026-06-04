@@ -1,0 +1,23 @@
+# Evaluation Configuration for SemanticNav
+r2r_data_path: data/R2R
+split: val_unseen
+max_episodes: 1000
+success_distance: 3.0       # meters - R2R standard success threshold
+
+# Metrics to compute
+metrics:
+  - success_rate
+  - spl
+  - ne
+  - oracle_sr
+
+# Output
+output_dir: outputs/eval_results
+save_trajectories: true
+save_per_episode: true
+
+# Evaluation behavior
+timeout_steps: 500          # max steps per episode
+use_oracle_stop: false      # if true, agent stops at closest point to goal
+
+# Splits available: train, val_seen, val_unseen, test

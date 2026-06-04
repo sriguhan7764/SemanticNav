@@ -1,0 +1,20 @@
+# Topological Map Configuration for SemanticNav
+node_connection_distance: 2.0       # meters - max distance to connect two nodes
+min_node_distance: 0.5              # meters - minimum distance between nodes
+semantic_embedding_dim: 512         # CLIP embedding dimension
+use_visual_features: true           # use CLIP embeddings for semantic search
+landmark_confidence_threshold: 0.7  # minimum confidence for landmark detection
+
+# Map building
+map_builder:
+  min_position_change: 0.5          # meters - minimum movement to add new node
+  max_edge_length: 3.0              # meters - maximum edge length
+  auto_connect_radius: 2.0          # meters - auto-connect nodes within this radius
+
+# Semantic search
+semantic_search:
+  top_k: 5                          # number of results in semantic search
+  similarity_threshold: 0.5         # minimum cosine similarity
+
+# Serialization
+map_format: json

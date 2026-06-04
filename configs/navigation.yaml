@@ -1,0 +1,22 @@
+# Navigation Configuration for SemanticNav
+max_waypoints: 20
+waypoint_reach_threshold: 0.5   # meters - distance to consider waypoint reached
+step_size: 0.25                 # meters per step
+max_steps_per_waypoint: 100     # max steps before declaring stuck
+backtrack_threshold: 3          # number of repeated positions before backtracking
+success_distance: 3.0           # meters - distance to goal for success
+
+# Local planner
+local_planner:
+  turn_angle_deg: 15.0          # degrees per turn action
+  forward_step_m: 0.25          # meters per forward step
+  heading_tolerance_deg: 10.0   # allowed heading error before turning
+  max_turn_steps: 24            # 360 / 15 = 24 max turns
+
+# Stuck detection
+stuck_window: 10                # steps to look back for stuck detection
+stuck_distance_threshold: 0.3   # meters - if moved less, considered stuck
+
+# Backtracking
+max_backtracks: 3               # maximum number of backtrack attempts
+backtrack_steps: 5              # steps to backtrack
